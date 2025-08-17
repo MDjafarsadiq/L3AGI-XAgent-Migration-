@@ -1,0 +1,41 @@
+# L3AGI XAgent Migration Dependencies
+# Core XAgent Framework
+xagent>=0.1.0
+openai>=1.0.0
+
+# Core Dependencies
+asyncio
+aiohttp>=3.8.0
+requests>=2.28.0
+pydantic>=1.10.0
+typing-extensions>=4.0.0
+
+# L3AGI Dependencies
+python-dotenv>=0.19.0
+json5>=0.9.0
+
+# Development Tools
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Optional Performance Enhancements
+uvloop>=0.17.0
+orjson>=3.8.0
+
+# XAgent Specific Dependencies
+charset-normalizer>=3.0.0
+colorama>=0.4.0
+jsonschema>=4.0.0
+Markdown>=3.4.0
+PyYAML>=6.0.0
+regex>=2022.0.0
+termcolor>=2.0.0
+tiktoken>=0.4.0
+tqdm>=4.64.0
+uvicorn>=0.18.0
+tenacity>=8.0.0
+redis>=4.3.0
+websockets>=10.0.0
+cryptography>=37.0.0
+inputimeout>=1.0.0
